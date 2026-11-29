@@ -1,0 +1,10 @@
+Level 0: Survive - props.glb
+Source: https://github.com/animenzzz128/level-0-survive (public/assets/models/props.glb), collected 2026-11-30
+Author: Jacky Yao (animenzzz128), built with Blender scripts (tools/blender/build_props.py), original to the game
+License: Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0), per the repo's CREDITS.md. Full text: LICENSE-CC-BY-SA-3.0.txt
+Credit required: "Level 0: Survive" by Jacky Yao; Backrooms concepts (Level 0 - "Threshold" by DivineAtlas, DrAkimoto, RobertGoerman) from the Backrooms Wiki, CC BY-SA 3.0.
+ShareAlike: adaptations must be released under CC BY-SA 3.0 or a compatible license.
+Changes by this library: none (file unmodified).
+Contents: 49 meshes, ~11k triangles: vending machine, water cooler, CRT TV cart, neon sign, door, exit door with keypad, tables, ceiling light panel, floor tile, traffic cone, thermos, VHS, battery, ammo can.
+Preview image: render by the repo author (tools/blender/previews/props.png), not a render of this file by the library.
+Excluded from this pack: Hunyuan3D-based creature models, first-person pistol, AI concept images (rights unconfirmed).
