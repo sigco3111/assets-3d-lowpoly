@@ -1,0 +1,15 @@
+Dead Summer 캐릭터 모델 6종 (CC BY 4.0, 표기 필수)
+License: Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Collected via https://github.com/sigco3111/dead-summer (CREDITS.md) , fork of https://github.com/Tetriss22/dead-summer
+
+All six files were MODIFIED by the Dead Summer author: mesh simplification, textures resized + WebP, meshopt compression, re-scaled, materials simplified/tinted, animations retargeted.
+
+models/hero.glb  "Cool Man" by ardhanaputra  https://sketchfab.com/models/ad14b71697dd4ea7836c1f06c75e5f72
+models/z1.glb    "Zombie Walk Test" by oscar_creativo  https://sketchfab.com/models/165fd9342c364216bfdd8c2f1102223c
+models/z2.glb    "Zombie" by pxltiger  https://sketchfab.com/models/73ef58af341e46afba1da53366ed79cf
+models/z3.glb    "Zombie Hazmat" by LxNazarov  https://sketchfab.com/models/49b3b4307f6a4d2386fdb02354158d04
+models/z6.glb    "Realistic Zombie Hitman" by jungle_jim  https://sketchfab.com/models/8293bad9869e4a4d8a5f864c58b25a40
+models/z8.glb    "Animated Injured Zombie Crawling Loop" by LasquetiSpice  https://sketchfab.com/models/92e32f2303fa4a339590c243fd6c505a
+
+Using these models requires crediting each author (title, author, source link, license) and noting that changes were made.
+Files use meshopt compression and WebP textures: load with three.js GLTFLoader + MeshoptDecoder.

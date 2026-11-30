@@ -1,0 +1,15 @@
+{
+ "name": "Dead Summer 좀비·생존자 캐릭터 6종 (CC BY 4.0)",
+ "author": "ardhanaputra, oscar_creativo, pxltiger, LxNazarov, jungle_jim, LasquetiSpice (Sketchfab)",
+ "url": "https://github.com/sigco3111/dead-summer",
+ "license": "CC-BY 4.0",
+ "attr": "필수 (CC BY 4.0): 모델마다 제목·작가·출처 링크 표기, 변경 사실 표기. 목록은 zip 안 CREDITS.txt",
+ "tags": "3d,character,zombie,survivor,horror,rigged,animated,glb,sketchfab,cc-by",
+ "kind": "3D 모델",
+ "notes": "GLB 6개(hero 1명, 좀비 5종, 총 약 4.9MB): Cool Man, Zombie Walk Test, Zombie, Zombie Hazmat, Realistic Zombie Hitman, Animated Injured Zombie Crawling Loop. 모두 Dead Summer 원작자가 최적화(메시 단순화, WebP 텍스처, meshopt 압축)·스케일·재질 단순화·애니메이션 리타겟팅한 수정본(CC BY 4.0 변경 표기). three.js GLTFLoader+MeshoptDecoder 필요. 출처는 Dead Summer 저장소 CREDITS.md 기준이며 Sketchfab 원본 페이지 라이선스는 이 라이브러리가 직접 대조하지 않음. 미리보기는 zip의 GLB를 three.js로 직접 렌더(기본 포즈). 게임의 건물·차량·텍스처 등 코드 생성물과 원작 코드는 재사용 허락이 없어 제외",
+ "slug": "dead-summer-characters",
+ "zip": "dead-summer-characters.zip",
+ "file": "dead-summer-characters/dead-summer-characters.zip",
+ "date": "2026-11-30",
+ "preview": "preview.png"
+}
