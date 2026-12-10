@@ -1,0 +1,4 @@
+라이선스 근거 기록 (rpg-animations-glb-free)
+- Godot Asset Store 페이지 라이선스 표기: MIT
+- 페이지: https://store.godotengine.org/asset/explosive-llc/rpg-character-animations-pack-free/
+- 확인일: 2026-12-10
