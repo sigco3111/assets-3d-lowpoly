@@ -2337,3 +2337,11 @@ github.com/achrefelouafi 공개 저장소들에 흩어진 3D 에셋 중 재배�
 - 파일: `basic-procedural-building-kit.zip` — 릴리스 v9.0 첨부
 - 제작: Chiro Studio / achrefelouafi / 라이선스: MIT / 원본: https://github.com/achrefelouafi/BasicProceduralBuilding
 - 내용: GLB 1종; 저장소 자체 .blend에서 익스포트(README: "no textures or external assets")
+
+### PBR Arming Sword
+- [다운로드와 분할 압축 안내](https://github.com/sigco3111/assets-3d-lowpoly/releases/tag/pbr-arming-sword-godot-v1) · [출처](https://store.godotengine.org/asset/vairek/pbr-arming-sword/) · CC0 1.0
+- [팩 상세와 해시](pbr-arming-sword/pack.md)
+
+### Rocks Pack (Shimon Ayalon)
+- [다운로드와 분할 압축 안내](https://github.com/sigco3111/assets-3d-lowpoly/releases/tag/shimon-rocks-pack-godot-v1) · [출처](https://store.godotengine.org/asset/shimon-ayalon/rocks-pack/) · CC0 1.0
+- [팩 상세와 해시](shimon-rocks-pack/pack.md)
